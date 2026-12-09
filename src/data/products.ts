@@ -44,8 +44,8 @@ export const products: Product[] = [
     name: 'The Giving Guru',
     tagline: 'Coordinate the gifts equally.',
     imagePath: '/images/products/giving-guru-gift-organizer.png',
-    url: '/products/the-giving-guru',
-    isExternal: false,
+    url: 'https://thegivingguru.tech/',
+    isExternal: true,
     status: 'In development',
   },
 ];
